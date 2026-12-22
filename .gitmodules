@@ -1,0 +1,6 @@
+[submodule "Rent_UI"]
+	path = Rent_UI
+	url = https://github.com/Pratik-Code7/Real-Estate-Marketplace-Frontend.git
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/Pratik-Code7/Real-Estate-Marketplace-Backend.git
