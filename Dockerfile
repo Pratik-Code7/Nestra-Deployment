@@ -7,6 +7,9 @@ COPY ./Rent_UI/package*.json ./
 RUN npm install
 
 COPY ./Rent_UI/ ./
+
+ENV VITE_API_URL=/api
+
 RUN npm run build
 
 
